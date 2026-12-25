@@ -80,5 +80,11 @@ not true dynamic walking — see [`docs/DESIGN.md`](docs/DESIGN.md) and `docs/ST
 
 ## Acknowledgements
 Built on the open-source **Asimov** humanoid MuJoCo model
-([`asimovinc/asimov-1`](https://github.com/asimovinc/asimov-1), CERN-OHL / GPL). The model is fetched at
-setup, not redistributed here.
+([`asimovinc/asimov-1`](https://github.com/asimovinc/asimov-1), CERN-OHL / GPL) and the walking
+reference from [`asimovinc/asimov-mjlab`](https://github.com/asimovinc/asimov-mjlab) (Apache-2.0).
+`scripts/fetch_model.sh` downloads both at setup, pinned to the versions this project was built on;
+neither is redistributed here.
+
+## License
+Copyright 2026 Jin Wei Lim. All rights reserved. You're welcome to read the code and run it to
+evaluate the work. Anything else needs my permission: see [LICENSE](LICENSE).

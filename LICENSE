@@ -1,0 +1,29 @@
+Copyright (c) 2026 Jin Wei Lim. All rights reserved.
+
+This repository is public so that people can see and evaluate the work.
+
+You may:
+
+  - read the code and documentation;
+  - download it and run it, unmodified, to evaluate it.
+
+Anything else needs prior written permission from the copyright holder. In
+particular, without permission you may not modify it, redistribute it, sell
+it, or use it or any part of it in a product, service or other project,
+whether commercial or not.
+
+To ask for permission, contact the author at https://github.com/jwl3g14.
+
+GitHub's Terms of Service separately let GitHub users view and fork public
+repositories on GitHub. A fork gives no rights beyond those above.
+
+The Asimov robot model and walking reference that the setup script downloads
+belong to their authors and keep their own licenses. They are not part of this
+repository.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR ITS USE.

@@ -3,6 +3,8 @@ name = "humanoid-asimov"
 version = "0.0.1"
 description = "Monocular + IMU + leg-odometry state estimator with online self-calibration for a bipedal humanoid in MuJoCo."
 readme = "README.md"
+license = "LicenseRef-All-Rights-Reserved"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "mujoco>=3.10",
