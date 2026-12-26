@@ -13,7 +13,7 @@
                         (embedded)" below. Regenerate from the repo:
                           .venv/bin/python - <<'EOF'
                           import numpy as np, json
-                          from humanoid_asimov.estimator import LegOdometry, RobotKinematics, exp_so3, quat2mat
+                          from humanoid_state_estimation.estimator import LegOdometry, RobotKinematics, exp_so3, quat2mat
                           d = np.load('data/walk_dataset.npz', allow_pickle=True)
                           t,gyro,enc_q,contact = d['t'],d['gyro'],d['enc_q'],d['contact']
                           gt_pos,gt_quat = d['gt_pos'],d['gt_quat']; jn = list(d['joint_names'])
@@ -63,7 +63,7 @@
   7. Keep it self-contained: no CDNs, no web fonts, no remote images, ever.
      The only external reference is the relative link back to index.html.
 
-  Sources of truth: src/humanoid_asimov/estimator.py, scripts/run_estimator.py,
+  Sources of truth: src/humanoid_state_estimation/estimator.py, scripts/run_estimator.py,
   scripts/run_nees.py, data/walk_dataset.npz, docs/DESIGN.md,
   docs/STAGE1_ESKF_REVIEW.md.
   ============================================================================
@@ -385,7 +385,7 @@
   <!--      flip a card's dot + STEP chip when that piece lands             -->
   <!-- ==================================================================== -->
   <section class="sec">
-    <div class="seclabel"><b>01</b> THE FILTER — CONTACT-AIDED ERROR-STATE EKF <span class="rule"></span><span class="note">src/humanoid_asimov/estimator.py · all three blocks landed · docs/STAGE1_ESKF_REVIEW.md</span></div>
+    <div class="seclabel"><b>01</b> THE FILTER — CONTACT-AIDED ERROR-STATE EKF <span class="rule"></span><span class="note">src/humanoid_state_estimation/estimator.py · all three blocks landed · docs/STAGE1_ESKF_REVIEW.md</span></div>
 
     <div class="pipeline">
       <!-- PREDICT (built) -->
@@ -836,7 +836,7 @@
   </section>
 
   <footer>
-    <b>provenance</b> — src/humanoid_asimov/estimator.py (strapdown · contact update · 18-dim ESKF ·
+    <b>provenance</b> — src/humanoid_state_estimation/estimator.py (strapdown · contact update · 18-dim ESKF ·
     RobotKinematics · LegOdometry) · scripts/run_estimator.py · scripts/run_nees.py (M=10 seeds) ·
     data/walk_dataset.npz (8 s @ 500 Hz · IMU noise on · seed 0) · docs/STAGE1_ESKF_REVIEW.md<br>
     <b>results</b> — leg-odom canvases read embedded constants (decimated ×16 → 250 pts) · summary viz drawn

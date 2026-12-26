@@ -1,5 +1,5 @@
 [project]
-name = "humanoid-asimov"
+name = "humanoid-state-estimation"
 version = "0.0.1"
 description = "Monocular + IMU + leg-odometry state estimator with online self-calibration for a bipedal humanoid in MuJoCo."
 readme = "README.md"
@@ -26,4 +26,4 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/humanoid_asimov"]
+packages = ["src/humanoid_state_estimation"]

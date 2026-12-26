@@ -11,8 +11,8 @@ import time
 import mujoco
 import mujoco.viewer
 
-from humanoid_asimov.scene import build_model
-from humanoid_asimov.walk import WalkController, loop_heading
+from humanoid_state_estimation.scene import build_model
+from humanoid_state_estimation.walk import WalkController, loop_heading
 
 PERIOD = 24.0
 CYCLE_KEYS = {ord("C"), ord("c"), ord("["), ord("]"), 258}   # C / [ / ] / Tab(GLFW 258)

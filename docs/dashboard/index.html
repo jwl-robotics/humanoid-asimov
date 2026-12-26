@@ -38,7 +38,7 @@
                        sub-pages the same way.
 
   Sources of truth: docs/DESIGN.md, docs/STAGE0_REVIEW.md, docs/STAGE1_ESKF_REVIEW.md,
-  docs/STAGE2_VIO_DESIGN.md, src/humanoid_asimov/{scene,walk,sensors,estimator,vision,vio}.py,
+  docs/STAGE2_VIO_DESIGN.md, src/humanoid_state_estimation/{scene,walk,sensors,estimator,vision,vio}.py,
   data/walk_dataset.npz, data/loop_tracks.npz.
   ============================================================================
 -->
@@ -312,7 +312,7 @@
 <header>
   <div class="wrap">
     <div class="topline">
-      <span>humanoid-asimov <span style="color:var(--faint)">/</span> estimator console</span>
+      <span>humanoid-state-estimation <span style="color:var(--faint)">/</span> estimator console</span>
       <span class="live"><span class="dot" style="vertical-align:1px"></span>&nbsp;SIM ONLINE&nbsp;·&nbsp;UPDATED <span id="updated">2026-07-21</span></span>
     </div>
     <h1><span class="tick">▍</span>HUMANOID STATE ESTIMATION</h1>
@@ -384,7 +384,7 @@
           <div class="rd"><b>+ head_cam</b> — absent upstream <span class="sep">·</span> fovy 70° · 15° down<br>
           <b>+ firm foot contact</b> — condim 3→4, µ<sub>tors</sub> 0.1, solref 0.005<br>
           <b>+ feature room</b> — walls · panels · pillars · concrete floor — visual-only, stage 2</div>
-          <div class="src">src/humanoid_asimov/scene.py</div>
+          <div class="src">src/humanoid_state_estimation/scene.py</div>
         </div>
 
         <div class="node cpt" id="nd-walk" style="left:60px;top:440px;width:280px">
@@ -393,7 +393,7 @@
           <div class="rd">PD-tracks the open imitation gait (12 leg joints @ 50 Hz, 1.25 Hz)<br>
           + torso <b>virtual support</b> ≈ <b>44% BW</b> offload <span class="sep">·</span> τ clip 150 N·m</div>
           <div class="warnstrip">DEV STAND-IN · LOAD-BEARING SUPPORT · NOT TRUE DYNAMIC WALKING — real RL policy = next milestone</div>
-          <div class="src">src/humanoid_asimov/walk.py · data/walking_1.25Hz_50Hz.csv</div>
+          <div class="src">src/humanoid_state_estimation/walk.py · data/walking_1.25Hz_50Hz.csv</div>
         </div>
 
         <!-- col 2 · sensors -->
@@ -442,7 +442,7 @@
           <div class="blk" id="blk-vio"><span class="t">visual rel-rotation · stage 2 ✓</span>anchored SO(3) update on a cloned rotation (18→21) — observes yaw drift + b<sub>g,z</sub> <a class="dlink" href="vio.html">▸ vio</a> <a class="dlink" href="frontend.html">▸ front-end</a></div>
           <div class="blk" id="blk-calib"><span class="t">online auto-calibration · stage 3 ✓</span>camera-mount extrinsic δφ<sub>HC</sub> recovered online (21→25) — a gentle neck scan (3b) halves the weak axis; t<sub>d</sub> unfrozen recovers a 10 ms offset to +0.6 ms <a class="dlink" href="calib.html">▸ calib</a></div>
           <div class="blk" id="blk-timing"><span class="t">delay compensation · stage 4b ✓</span>StampedStream + ReplayFilter: stamped late measurements fuse at their stamp, buffered IMU replays forward — 15 ms latency 6.46→0.23% <a class="dlink" href="embedded.html">▸ timing</a></div>
-          <div class="src">src/humanoid_asimov/{estimator,vision,vio,calib}.py · scripts/run_vio.py · run_calib.py</div>
+          <div class="src">src/humanoid_state_estimation/{estimator,vision,vio,calib}.py · scripts/run_vio.py · run_calib.py</div>
         </div>
 
         <!-- col 4 · state / eval -->
@@ -727,7 +727,7 @@
   </section>
 
   <footer>
-    <b>provenance</b> — src/humanoid_asimov/{scene, walk, sensors, estimator, vision, vio, calib, embedded, timing, nav}.py · scripts/ ·
+    <b>provenance</b> — src/humanoid_state_estimation/{scene, walk, sensors, estimator, vision, vio, calib, embedded, timing, nav}.py · scripts/ ·
     docs/DESIGN.md · docs/STAGE0_REVIEW.md · docs/STAGE1_ESKF_REVIEW.md · docs/STAGE2_VIO_DESIGN.md ·
     docs/STAGE2_FRONTEND_DESIGN.md · docs/STAGE3_CALIB_DESIGN.md · docs/CAPSTONE_REVIEW.md ·
     robot model + gait CSV vendored from the open Asimov humanoid platform (fetched, not redistributed)<br>

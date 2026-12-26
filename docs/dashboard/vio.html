@@ -14,7 +14,7 @@
                         scripts/check_features.py).
   5. APPROACH (03)   -> pipeline cards + 21-dim state strip + H-block strip +
                         measurement SVG; source of truth is
-                        docs/STAGE2_VIO_DESIGN.md and src/humanoid_asimov/
+                        docs/STAGE2_VIO_DESIGN.md and src/humanoid_state_estimation/
                         {vision,vio}.py. Front-end mosaic from
                         scripts/render_loop_video.py / run_frontend.py.
   6. VERIFY (04)     -> canary figure from scripts/check_projection.py; FD
@@ -70,7 +70,7 @@
       estimator.html.
 
   Sources of truth: docs/STAGE2_VIO_DESIGN.md, docs/STAGE1_ESKF_REVIEW.md,
-  src/humanoid_asimov/{vision,vio,scene,walk}.py, scripts/{run_frontend,
+  src/humanoid_state_estimation/{vision,vio,scene,walk}.py, scripts/{run_frontend,
   run_vio,check_projection,check_features,check_vio_jacobian}.py,
   data/loop_tracks.npz.
   ============================================================================
@@ -474,7 +474,7 @@
   <!-- 02 · THE WORLD — a room vision can grip + a loop worth closing        -->
   <!-- ==================================================================== -->
   <section class="sec">
-    <div class="seclabel"><b>02</b> THE WORLD — A ROOM VISION CAN GRIP · A LOOP WORTH CLOSING <span class="rule"></span><span class="note">src/humanoid_asimov/scene.py · walk.py — visual-only, dynamics untouched</span></div>
+    <div class="seclabel"><b>02</b> THE WORLD — A ROOM VISION CAN GRIP · A LOOP WORTH CLOSING <span class="rule"></span><span class="note">src/humanoid_state_estimation/scene.py · walk.py — visual-only, dynamics untouched</span></div>
 
     <p class="secintro">
       The vendored scene was <em>VIO-hostile</em>: a repeating checker floor (every corner looks like every
@@ -545,7 +545,7 @@
   <!-- 03 · THE APPROACH — anchored relative rotation, loosely coupled       -->
   <!-- ==================================================================== -->
   <section class="sec">
-    <div class="seclabel"><b>03</b> THE APPROACH — ANCHORED RELATIVE ROTATION <span class="rule"></span><span class="note">src/humanoid_asimov/vision.py · vio.py · docs/STAGE2_VIO_DESIGN.md</span></div>
+    <div class="seclabel"><b>03</b> THE APPROACH — ANCHORED RELATIVE ROTATION <span class="rule"></span><span class="note">src/humanoid_state_estimation/vision.py · vio.py · docs/STAGE2_VIO_DESIGN.md</span></div>
 
     <div class="pipeline">
       <!-- FRONT-END -->
@@ -984,7 +984,7 @@
   </section>
 
   <footer>
-    <b>provenance</b> — src/humanoid_asimov/vision.py (CameraModel · FeatureTracker · AnchorRotationEstimator ·
+    <b>provenance</b> — src/humanoid_state_estimation/vision.py (CameraModel · FeatureTracker · AnchorRotationEstimator ·
     head-cam FK extrinsics) · vio.py (VioESKF: clone · SO(3) update · re-anchor) · scene.py (feature room,
     visual-only) · walk.py (loop_heading) · scripts/{run_frontend, run_vio, check_projection, check_features,
     check_vio_jacobian}.py · data/loop_tracks.npz · docs/STAGE2_VIO_DESIGN.md<br>

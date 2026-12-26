@@ -22,12 +22,12 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from humanoid_asimov.calib import CalibVioESKF
-from humanoid_asimov.estimator import RobotKinematics, exp_so3, log_so3, quat2mat
-from humanoid_asimov.scene import HEAD_CAM_QUAT
-from humanoid_asimov.sensors import ImuNoise
-from humanoid_asimov.vision import AnchorRotationEstimator, CameraModel, FeatureTracker, HeadCamExtrinsics
-from humanoid_asimov.walk import loop_heading, simulate
+from humanoid_state_estimation.calib import CalibVioESKF
+from humanoid_state_estimation.estimator import RobotKinematics, exp_so3, log_so3, quat2mat
+from humanoid_state_estimation.scene import HEAD_CAM_QUAT
+from humanoid_state_estimation.sensors import ImuNoise
+from humanoid_state_estimation.vision import AnchorRotationEstimator, CameraModel, FeatureTracker, HeadCamExtrinsics
+from humanoid_state_estimation.walk import loop_heading, simulate
 
 RENDERS = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "renders"))
 _GL2CV = np.diag([1.0, -1.0, -1.0])

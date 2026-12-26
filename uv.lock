@@ -221,7 +221,7 @@ wheels = [
 ]
 
 [[package]]
-name = "humanoid-asimov"
+name = "humanoid-state-estimation"
 version = "0.0.1"
 source = { editable = "." }
 dependencies = [

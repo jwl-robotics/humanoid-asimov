@@ -14,7 +14,7 @@ import cv2
 import mujoco
 import numpy as np
 
-from humanoid_asimov.scene import build_model
+from humanoid_state_estimation.scene import build_model
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RENDERS = os.path.abspath(os.path.join(HERE, "..", "renders"))

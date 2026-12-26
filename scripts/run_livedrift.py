@@ -16,11 +16,11 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from humanoid_asimov.estimator import ESKF, LegOdometry, RobotKinematics, exp_so3, quat2mat
-from humanoid_asimov.sensors import ImuNoise
-from humanoid_asimov.vio import VioESKF
-from humanoid_asimov.vision import AnchorRotationEstimator, CameraModel, FeatureTracker, HeadCamExtrinsics
-from humanoid_asimov.walk import loop_heading, simulate
+from humanoid_state_estimation.estimator import ESKF, LegOdometry, RobotKinematics, exp_so3, quat2mat
+from humanoid_state_estimation.sensors import ImuNoise
+from humanoid_state_estimation.vio import VioESKF
+from humanoid_state_estimation.vision import AnchorRotationEstimator, CameraModel, FeatureTracker, HeadCamExtrinsics
+from humanoid_state_estimation.walk import loop_heading, simulate
 
 RENDERS = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "renders"))
 # ANCHOR_MAX_AGE 4.0 s (vs 2.0 in run_vio): the multi-lap monitor favours longer-lived anchors so the

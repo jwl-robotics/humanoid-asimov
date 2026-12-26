@@ -11,9 +11,9 @@ import cv2
 import mujoco
 import numpy as np
 
-from humanoid_asimov.scene import build_model
-from humanoid_asimov.vision import FeatureTracker
-from humanoid_asimov.walk import WalkController, loop_heading
+from humanoid_state_estimation.scene import build_model
+from humanoid_state_estimation.vision import FeatureTracker
+from humanoid_state_estimation.walk import WalkController, loop_heading
 
 PERIOD, FPS, VW, VH = 24.0, 20, 480, 360
 WIN = "VIO  —  external  |  head-cam + live feature tracks"

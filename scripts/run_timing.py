@@ -20,9 +20,9 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from humanoid_asimov.embedded import apply_embedded_noise
-from humanoid_asimov.estimator import ESKF, RobotKinematics, quat2mat
-from humanoid_asimov.timing import ReplayFilter, StampedStream
+from humanoid_state_estimation.embedded import apply_embedded_noise
+from humanoid_state_estimation.estimator import ESKF, RobotKinematics, quat2mat
+from humanoid_state_estimation.timing import ReplayFilter, StampedStream
 
 DATA = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data", "walk_dataset.npz"))
 RENDERS = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "renders"))

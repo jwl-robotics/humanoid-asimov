@@ -12,8 +12,8 @@ import time
 import mujoco
 import mujoco.viewer
 
-from humanoid_asimov.scene import build_model
-from humanoid_asimov.walk import WalkController
+from humanoid_state_estimation.scene import build_model
+from humanoid_state_estimation.walk import WalkController
 
 
 def main():

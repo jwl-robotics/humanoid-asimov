@@ -12,7 +12,7 @@ import os
 
 import numpy as np
 
-from humanoid_asimov.estimator import ESKF, LegOdometry, RobotKinematics, exp_so3, quat2mat
+from humanoid_state_estimation.estimator import ESKF, LegOdometry, RobotKinematics, exp_so3, quat2mat
 
 DATASET = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data", "walk_dataset.npz"))
 RENDERS = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "renders"))

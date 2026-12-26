@@ -22,7 +22,7 @@ Stage-2 estimator when wrong (real before/after). **Order:** 3.0 rotation → 3.
 residual; front-end already persists bearings for it); IMU scale/misalignment (excitation-poor here);
 rolling-shutter/latency → Stage 4.
 
-## 1. State augmentation — `CalibVioESKF(VioESKF)` in new `src/humanoid_asimov/calib.py`
+## 1. State augmentation — `CalibVioESKF(VioESKF)` in new `src/humanoid_state_estimation/calib.py`
 Subclass; **never modify** `ESKF`/`VioESKF` (stay byte-identical + reproducible). Error layout:
 ```
 δx(25) = [δp 0:3 | δv 3:6 | δθ 6:9 | δb_g 9:12 | δb_a 12:15 | δb_c 15:18 |

@@ -1,8 +1,9 @@
-# humanoid-asimov
+# humanoid-state-estimation
 
 A monocular-camera + IMU + leg-odometry **state estimator** with **online self-calibration** for a
-bipedal humanoid in MuJoCo simulation — validated against embedded-systems sensor noise and closed
-around a **navigation** slice.
+bipedal humanoid in MuJoCo simulation (the open-source
+[Asimov](https://github.com/asimovinc/asimov-1)) — validated against embedded-systems sensor noise and
+closed around a **navigation** slice.
 
 ![The robot walking its loop (left) and the single head camera with the live KLT feature tracks the VIO front-end uses (right)](docs/hero.gif)
 
@@ -33,11 +34,11 @@ Full write-ups live in [`docs/`](docs/) and the living, self-contained dashboard
 
 ## Layout
 ```
-src/humanoid_asimov/   sim harness (scene, walk, sensors) + estimator, vio, calib, vision, embedded, nav
-scripts/               per-stage entry points (run_*.py) + FD Jacobian checks (check_*.py) + viewers (view_*.py)
-docs/                  design notes, per-stage reviews, and docs/dashboard/ (living overview + deep-dives)
-data/                  logged onboard sensors + ground truth (walk_dataset.npz)
-external/              vendored robot model (fetched at setup, not committed)
+src/humanoid_state_estimation/   sim harness (scene, walk, sensors) + estimator, vio, calib, vision, embedded, nav
+scripts/                         per-stage entry points (run_*.py) + FD Jacobian checks (check_*.py) + viewers (view_*.py)
+docs/                            design notes, per-stage reviews, and docs/dashboard/ (living overview + deep-dives)
+data/                            logged onboard sensors + ground truth (walk_dataset.npz)
+external/                        vendored robot model (fetched at setup, not committed)
 ```
 
 ## Setup

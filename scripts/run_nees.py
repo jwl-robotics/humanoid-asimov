@@ -15,9 +15,9 @@ import os
 import numpy as np
 from scipy.stats import chi2
 
-from humanoid_asimov.estimator import ESKF, RobotKinematics, log_so3, quat2mat
-from humanoid_asimov.sensors import ImuNoise
-from humanoid_asimov.walk import simulate
+from humanoid_state_estimation.estimator import ESKF, RobotKinematics, log_so3, quat2mat
+from humanoid_state_estimation.sensors import ImuNoise
+from humanoid_state_estimation.walk import simulate
 
 RENDERS = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "renders"))
 M = 10                                                   # seeds for the M-run ANEES

@@ -15,7 +15,7 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from humanoid_asimov.scene import build_spec
+from humanoid_state_estimation.scene import build_spec
 
 RENDERS = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "renders"))
 W = H = 680

@@ -9,8 +9,8 @@ t̂d = 0 and t̂d = 20 ms (the C-factored form).
 """
 import numpy as np
 
-from humanoid_asimov.calib import CalibVioESKF
-from humanoid_asimov.estimator import RobotKinematics, exp_so3, log_so3
+from humanoid_state_estimation.calib import CalibVioESKF
+from humanoid_state_estimation.estimator import RobotKinematics, exp_so3, log_so3
 
 KIN = RobotKinematics()
 

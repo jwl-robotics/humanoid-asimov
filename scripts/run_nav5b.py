@@ -28,14 +28,14 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from humanoid_asimov.estimator import ESKF, RobotKinematics, exp_so3, quat2mat
-from humanoid_asimov.nav import WaypointNavigator
-from humanoid_asimov.sensors import ImuNoise
-from humanoid_asimov.timing import ReplayFilter, StampedStream
-from humanoid_asimov.vio import VioESKF
-from humanoid_asimov.vision import (AnchorRotationEstimator, CameraModel, FeatureTracker,
+from humanoid_state_estimation.estimator import ESKF, RobotKinematics, exp_so3, quat2mat
+from humanoid_state_estimation.nav import WaypointNavigator
+from humanoid_state_estimation.sensors import ImuNoise
+from humanoid_state_estimation.timing import ReplayFilter, StampedStream
+from humanoid_state_estimation.vio import VioESKF
+from humanoid_state_estimation.vision import (AnchorRotationEstimator, CameraModel, FeatureTracker,
                                     HeadCamExtrinsics, _LK)
-from humanoid_asimov.walk import simulate
+from humanoid_state_estimation.walk import simulate
 
 RENDERS = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "renders"))
 DATA = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data"))
@@ -217,8 +217,8 @@ def run_variant(variant, seed=SEED, sig_contact=SIG_CONTACT, tag=None):
     render = dict(render_camera="head_cam", fps=KF_HZ) if variant == "vio" else {}
 
     # simulate() resolves joint names after build; grab them via a tiny pre-run of Sensors
-    from humanoid_asimov.scene import build_model
-    from humanoid_asimov.sensors import Sensors
+    from humanoid_state_estimation.scene import build_model
+    from humanoid_state_estimation.sensors import Sensors
     jn_holder[0] = list(Sensors(build_model(add_environment=True)).joint_names)
 
     _, _, log, _ = simulate(seconds=SECONDS, environment=True, imu_noise=ImuNoise(), seed=seed,

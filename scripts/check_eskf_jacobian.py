@@ -12,7 +12,7 @@ import os
 
 import numpy as np
 
-from humanoid_asimov.estimator import ESKF, RobotKinematics, exp_so3, log_so3
+from humanoid_state_estimation.estimator import ESKF, RobotKinematics, exp_so3, log_so3
 
 KIN = RobotKinematics()
 DATA = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data", "walk_dataset.npz"))

@@ -12,8 +12,8 @@ import os
 import numpy as np
 from PIL import Image
 
-from humanoid_asimov.sensors import ImuNoise
-from humanoid_asimov.walk import save_dataset, simulate
+from humanoid_state_estimation.sensors import ImuNoise
+from humanoid_state_estimation.walk import save_dataset, simulate
 
 RENDERS = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "renders"))
 DATA = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data"))

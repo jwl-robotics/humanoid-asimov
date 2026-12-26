@@ -71,14 +71,14 @@ injects that motion as fake base yaw).
   bearings} + per-pair {anchor_id, R̃, n_inliers, parallax}. Regenerate frames from the seed if needed.
 
 ## Implementation plan
-**2.1 front-end** (`src/humanoid_asimov/vision.py` + `scripts/run_frontend.py`): `CameraModel` (K, GL→CV,
+**2.1 front-end** (`src/humanoid_state_estimation/vision.py` + `scripts/run_frontend.py`): `CameraModel` (K, GL→CV,
 pixel↔bearing), head-cam FK extrinsics, `FeatureTracker`, `AnchorRotationEstimator`; write `loop_tracks.npz`
 + diagnostics. **Verify vs GT (GT scores, never feeds):** track-length histogram (median ≥1.5 s, ≥60 tracks/kf,
 grid filled); FB survival >85%; RANSAC inliers >80% median; **rotation-vs-GT ≤2 mrad median, |bias| ≤0.5 mrad**
 (the money gate — sets `R_vis`); **convention canary** — reproject wall-panel corners with GT pose+K (pixel-exact
 overlay catches GL/CV flip, quat order, row-order, R vs Rᵀ); timing <5 ms/frame.
 
-**2.2 fusion** (`src/humanoid_asimov/vio.py`: `VioESKF(ESKF)` with `clone()`, `update_rel_rot()`, `re_anchor()`;
+**2.2 fusion** (`src/humanoid_state_estimation/vio.py`: `VioESKF(ESKF)` with `clone()`, `update_rel_rot()`, `re_anchor()`;
 `scripts/run_vio.py`; extend `run_nees.py`). Keep the Stage-1 `ESKF` class byte-identical. Per keyframe:
 predict+contact to `t_kf` → vision update → maybe re-anchor. Delay first update ~1 s (settle transients).
 **Verify (M=10 seeds):** loop close-gap VIO ≤0.4×ESKF and ≤5 cm; yaw error ≤4 mrad (staircase vs t^{3/2});

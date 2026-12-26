@@ -8,8 +8,8 @@ blocks must match to ~1e-6; all other blocks (δp, δv, δb_g, δb_a, δb_c) mus
 """
 import numpy as np
 
-from humanoid_asimov.estimator import RobotKinematics, exp_so3, log_so3
-from humanoid_asimov.vio import VioESKF
+from humanoid_state_estimation.estimator import RobotKinematics, exp_so3, log_so3
+from humanoid_state_estimation.vio import VioESKF
 
 
 def _rand_rot(rng, scale=1.0):

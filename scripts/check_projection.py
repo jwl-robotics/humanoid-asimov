@@ -13,10 +13,10 @@ import cv2
 import mujoco
 import numpy as np
 
-from humanoid_asimov.estimator import quat2mat
-from humanoid_asimov.scene import build_model
-from humanoid_asimov.sensors import Sensors
-from humanoid_asimov.vision import CameraModel, HeadCamExtrinsics
+from humanoid_state_estimation.estimator import quat2mat
+from humanoid_state_estimation.scene import build_model
+from humanoid_state_estimation.sensors import Sensors
+from humanoid_state_estimation.vision import CameraModel, HeadCamExtrinsics
 
 OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "renders", "stage2_projection.png"))
 W, H = 640, 480

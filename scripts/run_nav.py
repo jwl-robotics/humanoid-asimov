@@ -12,11 +12,11 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from humanoid_asimov.estimator import ESKF, RobotKinematics, quat2mat
-from humanoid_asimov.nav import WaypointNavigator
-from humanoid_asimov.scene import build_model
-from humanoid_asimov.sensors import ImuNoise, Sensors
-from humanoid_asimov.walk import simulate
+from humanoid_state_estimation.estimator import ESKF, RobotKinematics, quat2mat
+from humanoid_state_estimation.nav import WaypointNavigator
+from humanoid_state_estimation.scene import build_model
+from humanoid_state_estimation.sensors import ImuNoise, Sensors
+from humanoid_state_estimation.walk import simulate
 
 RENDERS = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "renders"))
 WAYPOINTS = [(3.0, 0.0), (3.0, 2.5), (0.3, 2.5), (0.3, -0.2)]

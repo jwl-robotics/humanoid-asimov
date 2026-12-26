@@ -2,8 +2,8 @@
 import mujoco
 import numpy as np
 
-from humanoid_asimov.scene import HEAD_CAMERA, build_model
-from humanoid_asimov.walk import simulate
+from humanoid_state_estimation.scene import HEAD_CAMERA, build_model
+from humanoid_state_estimation.walk import simulate
 
 
 def test_head_camera_present():

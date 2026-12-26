@@ -7,11 +7,11 @@ machinery must reduce to the plain predict-then-update loop. Run: .venv/bin/pyth
 import numpy as np
 import pytest
 
-from humanoid_asimov.estimator import ESKF, RobotKinematics, quat2mat
-from humanoid_asimov.sensors import ImuNoise
-from humanoid_asimov.timing import ReplayFilter, StampedStream
-from humanoid_asimov.vio import VioESKF
-from humanoid_asimov.walk import simulate
+from humanoid_state_estimation.estimator import ESKF, RobotKinematics, quat2mat
+from humanoid_state_estimation.sensors import ImuNoise
+from humanoid_state_estimation.timing import ReplayFilter, StampedStream
+from humanoid_state_estimation.vio import VioESKF
+from humanoid_state_estimation.walk import simulate
 
 ATOL, RTOL = 1e-13, 1e-9      # "identical up to replay bookkeeping" — far below any physical scale
 

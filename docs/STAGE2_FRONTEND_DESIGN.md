@@ -218,11 +218,11 @@ set.)
 
 ### 3.1 Diffs
 
-- `src/humanoid_asimov/vision.py` — `_t_basis`, `_sampson_px`, `_refine_rt` (IRLS-GN on
+- `src/humanoid_state_estimation/vision.py` — `_t_basis`, `_sampson_px`, `_refine_rt` (IRLS-GN on
   (R, t̂), ~60 lines, pure NumPy); `AnchorRotationEstimator` gains `refine=True`,
   `prior_gate=0.030`, `sampson_gate_px=1.5`, and `estimate(t, tracks, R_prior=None)`. Default-on;
   existing callers (`run_calib.py`, `run_livedrift.py`) get the refit with zero changes.
-- `src/humanoid_asimov/scene.py` — `_wall_texture` + `_apply_wall_texture` applied in
+- `src/humanoid_state_estimation/scene.py` — `_wall_texture` + `_apply_wall_texture` applied in
   `add_feature_room` (visual-only; collision/dynamics untouched).
 - `scripts/run_frontend.py` — gyro+FK prior for the gate, `ANCHOR_MAX_AGE = 2.0`, bias-vector
   reporting, gated-count reporting.

@@ -17,9 +17,9 @@ import os
 import cv2
 import numpy as np
 
-from humanoid_asimov.estimator import exp_so3, log_so3, quat2mat
-from humanoid_asimov.vision import (AnchorRotationEstimator, CameraModel, FeatureTracker, HeadCamExtrinsics)
-from humanoid_asimov.walk import loop_heading, simulate
+from humanoid_state_estimation.estimator import exp_so3, log_so3, quat2mat
+from humanoid_state_estimation.vision import (AnchorRotationEstimator, CameraModel, FeatureTracker, HeadCamExtrinsics)
+from humanoid_state_estimation.walk import loop_heading, simulate
 
 DATA = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data", "loop_tracks.npz"))
 PERIOD, KF_EVERY, ANCHOR_MAX_AGE, ANCHOR_MIN_SHARED = 24.0, 15, 2.0, 30
