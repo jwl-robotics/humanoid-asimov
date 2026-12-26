@@ -14,7 +14,7 @@ monocular camera + IMU + joint encoders, no depth, stereo, or lidar.*
 Locomotion is treated as a black box (a separate velocity-command-following controller). This project
 owns **state estimation + navigation** — the layer that answers *"where is the robot, how is it moving,
 and how does it reach a goal?"* from a single camera + IMU + joint encoders, with no external motion
-capture. Every filter Jacobian is finite-difference-verified in-repo. **[Explore the live dashboard →](https://jwl-robotics.github.io/humanoid-asimov/)**
+capture. Every filter Jacobian is finite-difference-verified in-repo. **[Explore the live dashboard →](https://jwl-robotics.github.io/humanoid-state-estimation/)**
 
 ## The arc — each stage's limitation motivates the next
 
